@@ -52,3 +52,7 @@ Install dependencies and commit hook.
 uv sync --dev
 uv run prek install
 ```
+
+## Cross-repo checks
+
+Pull requests here run the Ecosystem check from [DetectMateWorkspace](https://github.com/ait-detectmate/DetectMateWorkspace): it runs the workspace's `fast` suite, which tests Dataset together with the other DetectMate repos. If a change needs a matching PR in another DetectMate repo, pair them with a line in the PR body, for example `Depends-On: ait-detectmate/DetectMatePerformance#123`. Every push to `development` starts the DetectMateWorkspace lock advance, which records the combination of repo commits that passes together.
