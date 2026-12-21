@@ -367,7 +367,7 @@ dev = [
 
 [[package]]
 name = "detectmateperformance"
-version = "0.2.1"
+version = "0.2.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "levenshtein" },
@@ -379,9 +379,9 @@ dependencies = [
     { name = "setuptools" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/27/15/51a68487412d9eb145e6a308fdd8a1bac717931a42b4ac6ba8bb0013c5dd/detectmateperformance-0.2.1.tar.gz", hash = "sha256:e3270511b9feb8cba7b0584d0a0dad2e3456848fcb0b0d67b20dbb22f3eecaff", size = 1955618, upload-time = "2026-11-19T14:53:47Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/25/ee14e94e3077adfb5988eac28a78d46fc4b4de96cebfe950d4e82a619e16/detectmateperformance-0.2.2.tar.gz", hash = "sha256:322fe3a734b4ae93f97069a1014d81f4341ef4928102d1945243b6cee2db28a6", size = 1956341, upload-time = "2026-12-16T14:30:48.893Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/e2/bb26463f45a1dc5f299edc2a549b3e6f11dd9125e7aeca122f79153ceb14/detectmateperformance-0.2.1-py3-none-any.whl", hash = "sha256:3c44074683f789687461cf4b80e3acf4bcd91d43e1a86752513f73fc49035dd6", size = 1960193, upload-time = "2026-11-19T14:53:45.126Z" },
+    { url = "https://files.pythonhosted.org/packages/23/a9/673b7fc707279675b89ff91d1f51a69c67c07e6e36e96b949c93b241294f/detectmateperformance-0.2.2-py3-none-any.whl", hash = "sha256:b94f90774efe6c700f3431328859414f0ec4948bc08154f04f72ed036dd952ba", size = 1960544, upload-time = "2026-12-16T14:30:47.189Z" },
 ]
 
 [[package]]
